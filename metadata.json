@@ -1,0 +1,5 @@
+{
+  "name": "JESA/OCP Smart HSE SPA Generator",
+  "description": "A single-page, ultra-compact Safety Pre-Task Analysis (SPA) generator for JESA & OCP sites. Features intelligent job search, auto-filled hazards, and print-ready A4 output.",
+  "requestFramePermissions": []
+}
